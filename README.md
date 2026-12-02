@@ -18,8 +18,16 @@ python-review/
 ├── pyproject.toml        # 依赖 + ruff/mypy/pytest 配置
 ├── .venv/                # uv 创建，别提交
 ├── src/pyreview/         # 包代码：calc.py 是练习区，cli.py 是入口
-└── tests/                # pytest 用例
+├── tests/                # pytest 用例
+└── notes/                # 复习笔记（每天一条，跟着代码一起提交）
 ```
+
+## 笔记怎么写
+
+- 入口：[`notes/00-索引.md`](notes/00-索引.md)，里面有 28 天打卡表。
+- 每天复制 `notes/templates/每日模板.md`，另存为 `notes/dayNN-主题.md`。
+- 三条原则：用自己的话、记「为什么」、必须留一个「坑」。
+- VS Code / PyCharm 里直接编辑 Markdown 就能预览；以后想用 Obsidian，把 `notes/` 作为 vault 打开即可。
 
 ## 建议的用法
 
